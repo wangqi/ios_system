@@ -62,4 +62,4 @@ dkms.conf
 xcuserdata/
 .build
 .DS_Store
-prebuilt
+# Track the patched prebuilt xcframeworks so a fresh clone builds // wangqi modified 2026-12-04

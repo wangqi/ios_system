@@ -1,3 +1,4 @@
 [submodule "wasm3"]
 	path = wasm3
-	url = git@github.com:holzschu/wasm3.git
+	# https: a recursive clone without a GitHub SSH key (or with a stale host key) fails on the ssh url // wangqi modified 2026-12-04
+	url = https://github.com/holzschu/wasm3.git
